@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # **KNEE INJURY CLASSIFICATION**
 
 We have developed a project which uses MRI scans from the Stanford MRNet dataset, preprocessed into three planes: axial, coronal, and sagittal. Three different ResNet-18 models extract features from each plane individually, which are then combined into one feature vector. This feature vector is used to train a logistic regression classifier that makes the final predictions. A Streamlit dashboard allows users to upload MRI images and receive real-time injury predictions.
@@ -21,3 +22,6 @@ After running the model on the validation data, the model yielded good results i
 
 <img width="1512" alt="Screenshot 2024-12-05 at 12 21 33 PM" src="https://github.com/user-attachments/assets/33b65486-74f4-4848-944a-15fe2d3e0bbd">
 
+=======
+# knee-injury-classification
+>>>>>>> 7801326a33344a3393c6bbc1e410a824ccee007d
